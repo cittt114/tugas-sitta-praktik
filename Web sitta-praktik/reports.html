@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Laporan SITTA</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="stok.html" class="nav-link">Informasi Bahan Ajar</a>
+        <a href="tracking.html" class="nav-link">Tracking Pengiriman</a>
+        <div class="dropdown">
+          <button class="dropbtn">Laporan ▼</button>
+          <div class="dropdown-content">
+            <a
+              href="#"
+              onclick="
+                tampilkanMonitoringProgress();
+                return false;
+              "
+              >Monitoring Progress DO Bahan Ajar</a
+            >
+            <a
+              href="#"
+              onclick="
+                tampilkanRekapBahanAjar();
+                return false;
+              "
+              >Rekap Bahan Ajar</a
+            >
+          </div>
+        </div>
+        <a href="histori.html" class="nav-link">Histori Transaksi Bahan Ajar</a>
+      </div>
+      <button onclick="bukaBantuan()" class="btn-bantuan">Bantuan</button>
+      <button onclick="logout()" class="btn-logout">Keluar</button>
+    </nav>
+
+    <div class="container">
+      <div class="dashboard-header">
+        <img src="../img/ut.png" alt="Logo UT" class="logo-ut" />
+        <div class="header-text">
+          <h1>Laporan SITTA</h1>
+          <p>Sistem Informasi Tracking & Transaksi Aset</p>
+        </div>
+      </div>
+      <hr style="margin: 20px 0; border: none; border-top: 2px solid #ddd" />
+      <h3 id="greeting"></h3>
+      <div id="reportContainer" style="margin-top: 30px"></div>
+    </div>
+
+    <div id="modalPopUp" class="modal">
+      <div class="modal-content">
+        <span class="close" id="modalClose">&times;</span>
+        <h3 id="modalTitle">Informasi</h3>
+        <p id="modalText">Silakan pilih aksi.</p>
+      </div>
+    </div>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
+    <script>
+      // Tampilkan laporan default
+      window.onload = function () {
+        tampilkanMonitoringProgress();
+      };
+    </script>
+  </body>
+</html>

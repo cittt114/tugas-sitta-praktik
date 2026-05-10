@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SITTA - Login</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="login-body">
+    <div class="login-card">
+      <h2>Selamat Datang</h2>
+      <form id="formLogin">
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <p
+          id="btnLupa"
+          style="
+            text-align: right;
+            font-size: 12px;
+            color: #3498db;
+            cursor: pointer;
+          "
+        >
+          Lupa password ?
+        </p>
+        <button type="submit" class="btn-login">Masuk</button>
+        <p
+          id="btnDaftar"
+          style="
+            font-size: 12px;
+            margin-top: 15px;
+            color: #3498db;
+            cursor: pointer;
+          "
+        >
+          Belum punya akun?
+        </p>
+      </form>
+    </div>
+
+    <div id="modalPopUp" class="modal">
+      <div class="modal-content">
+        <span class="close" id="modalClose">&times;</span>
+        <h3 id="modalTitle">Informasi</h3>
+        <p id="modalText">Silakan pilih aksi.</p>
+      </div>
+    </div>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

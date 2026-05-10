@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SITTA - Stok Bahan Ajar</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a
+          href="#"
+          onclick="
+            window.location.href = 'dashboard.html';
+            return false;
+          "
+          class="nav-link"
+          >Dashboard</a
+        >
+        <a href="tracking.html" class="nav-link">Tracking Pengiriman</a>
+        <div class="dropdown">
+          <button class="dropbtn">Laporan ▼</button>
+          <div class="dropdown-content">
+            <a href="reports.html">Monitoring Progress DO Bahan Ajar</a>
+            <a href="reports.html">Rekap Bahan Ajar</a>
+          </div>
+        </div>
+        <a href="histori.html" class="nav-link">Histori Transaksi Bahan Ajar</a>
+      </div>
+      <button onclick="bukaBantuan()" class="btn-bantuan">Bantuan</button>
+      <button onclick="logout()" class="btn-logout">Keluar</button>
+    </nav>
+
+    <div class="container">
+      <div class="dashboard-header">
+        <img src="../img/ut.png" alt="Logo UT" class="logo-ut" />
+        <div class="header-text">
+          <h1>Informasi Stok Bahan Ajar</h1>
+          <p>Sistem Informasi Tracking & Transaksi Aset</p>
+        </div>
+      </div>
+      <hr style="margin: 20px 0; border: none; border-top: 2px solid #ddd" />
+      <h3 id="greeting"></h3>
+      <table id="tabelStok">
+        <thead>
+          <tr>
+            <th>Cover</th>
+            <th>Kode Lokasi</th>
+            <th>Kode Barang</th>
+            <th>Nama Barang</th>
+            <th>Jenis</th>
+            <th>Edisi</th>
+            <th>Stok</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div style="margin-top: 30px; padding: 20px; border-top: 2px solid #eee">
+        <h4>Tambah Stok Baru (DOM Manipulation)</h4>
+        <input type="text" id="newKode" placeholder="Kode Lokasi" />
+        <input type="text" id="newBarang" placeholder="Nama Barang" />
+        <input type="text" id="newJenis" placeholder="Jenis Barang" />
+        <input type="text" id="newEdisi" placeholder="Edisi" />
+        <input
+          type="text"
+          id="newCover"
+          placeholder="Cover URL (misal ../img/cover.jpg)"
+        />
+        <input type="number" id="newStok" placeholder="Jumlah Stok" />
+        <button
+          onclick="tambahBarisStok()"
+          style="padding: 10px; cursor: pointer"
+        >
+          Tambah Baris
+        </button>
+      </div>
+    </div>
+    <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

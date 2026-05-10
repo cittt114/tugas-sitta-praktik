@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SITTA - Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="tracking.html" class="nav-link">Tracking Pengiriman</a>
+        <div class="dropdown">
+          <button class="dropbtn">Laporan ▼</button>
+          <div class="dropdown-content">
+            <a href="reports.html">Monitoring Progress DO Bahan Ajar</a>
+            <a href="reports.html">Rekap Bahan Ajar</a>
+          </div>
+        </div>
+        <a href="histori.html" class="nav-link">Histori Transaksi Bahan Ajar</a>
+      </div>
+      <button onclick="bukaBantuan()" class="btn-bantuan">Bantuan</button>
+      <button onclick="logout()" class="btn-logout">Keluar</button>
+    </nav>
+
+    <div class="container">
+      <div class="dashboard-header">
+        <img src="../img/ut.png" alt="Logo UT" class="logo-ut" />
+        <div class="header-text">
+          <h1>Dashboard SITTA</h1>
+          <p>Sistem Informasi Tracking & Transaksi Aset</p>
+        </div>
+      </div>
+
+      <div class="dashboard-welcome">
+        <h3 id="greeting"></h3>
+      </div>
+    </div>
+
+    <div id="modalPopUp" class="modal">
+      <div class="modal-content">
+        <span class="close" id="modalClose">&times;</span>
+        <h3 id="modalTitle">Informasi</h3>
+        <p id="modalText">Silakan pilih aksi.</p>
+      </div>
+    </div>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
+    <script>
+      window.addEventListener("load", function () {
+        tampilkanGreeting();
+      });
+    </script>
+  </body>
+</html>
